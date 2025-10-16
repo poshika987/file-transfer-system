@@ -1,0 +1,34 @@
+{
+    "servers": [
+        {
+            "id": "server1",
+            "ip": "0.0.0.0",
+            "control_port": 4456,
+            "data_port": 4457,
+            "data_path": "server1_data",
+            "cert_file": "certs/cert.pem",
+            "key_file": "certs/key.pem",
+            "ca_file": "certs/ca.pem"
+        },
+        {
+            "id": "server2",
+            "ip": "0.0.0.0",
+            "control_port": 4458,
+            "data_port": 4459,
+            "data_path": "server2_data",
+            "cert_file": "certs/cert.pem",
+            "key_file": "certs/key.pem",
+            "ca_file": "certs/ca.pem"
+        },
+        {
+            "id": "server3",
+            "ip": "0.0.0.0",
+            "control_port": 4460,
+            "data_port": 4461,
+            "data_path": "server3_data",
+            "cert_file": "certs/cert.pem",
+            "key_file": "certs/key.pem",
+            "ca_file": "certs/ca.pem"
+        }
+    ]
+}
